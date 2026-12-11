@@ -1,373 +1,485 @@
+# MYNTRA SALES &amp; PRODUCT ANALYTICS DASHBOARD
+<a id="top"></a>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=220&section=header&text=MYNTRA%20SALES%20DASHBOARD&fontSize=50&fontColor=ffffff&fontAlignY=40" alt="Myntra Sales Dashboard banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=290&color=0:1A0B3B,45:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20DASHBOARD&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20%26%20PRODUCT%20ANALYTICS%20%C2%B7%20PR2&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Myntra Sales Dashboard banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=D6007F&center=true&vCenter=true&width=760&lines=Myntra+orders+turned+into+one+clean+story;Revenue+%C2%B7+Orders+%C2%B7+Brands+%C2%B7+City+Tiers;Analyze+%E2%80%A2+Visualize+%E2%80%A2+Grow" alt="Typing animation"/>
 
 <br/>
 
-<img src="assets/hero_banner.svg" alt="Myntra Sales and Product Analytics - Power BI Dashboard" width="100%"/>
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Theme](https://img.shields.io/badge/Theme-Purple%20%7C%20Magenta%20%7C%20Orange-D6007F?style=for-the-badge&labelColor=6A1B9A)
+![Pages](https://img.shields.io/badge/Pages-3-FF6F1A?style=for-the-badge&labelColor=1A0B3B)
+![Slicers](https://img.shields.io/badge/Slicers-3-780AED?style=for-the-badge&labelColor=1A0B3B)
+![Canvas](https://img.shields.io/badge/Canvas-1920%20x%201080-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
+![Data](https://img.shields.io/badge/Data%20as%20of-09--Dec--2026-D6007F?style=for-the-badge&labelColor=1A0B3B)
+![Status](https://img.shields.io/badge/Status-Completed-2E7D32?style=for-the-badge&labelColor=1A0B3B)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:1A0B3B,50:FF6F1A,100:1A0B3B" width="80%" alt="divider"/>
 
 <br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=D6007F&center=true&vCenter=true&width=760&lines=Turning+Myntra+orders+into+insights;Revenue+%7C+Orders+%7C+Brands+%7C+City+Tiers;3+Pages+%7C+Interactive+Slicers+%7C+Custom+Branded+Theme" alt="Typing animation"/></a>
+<a href="#overview"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20OVERVIEW-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Overview"/></a>
+<a href="#home"><img src="https://img.shields.io/badge/%F0%9F%8F%A0%20HOME-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Home"/></a>
+<a href="#sales"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20SALES-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Sales Overview"/></a>
+<a href="#product"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20PRODUCT-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Product Analysis"/></a>
+<a href="#sample-output"><img src="https://img.shields.io/badge/%F0%9F%93%A4%20SAMPLE%20OUTPUT-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Sample Output"/></a>
+<a href="#dataset"><img src="https://img.shields.io/badge/%F0%9F%97%83%EF%B8%8F%20DATASET-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Dataset"/></a>
+<a href="#design"><img src="https://img.shields.io/badge/%F0%9F%8E%A8%20DESIGN-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Design"/></a>
+<a href="#insights"><img src="https://img.shields.io/badge/%F0%9F%92%A1%20INSIGHTS-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Insights"/></a>
+<a href="#conclusion"><img src="https://img.shields.io/badge/%F0%9F%8E%AF%20CONCLUSION-1A0B3B?style=for-the-badge&labelColor=D6007F" alt="Conclusion"/></a>
 
-<br/>
+<br/><br/>
+<br/><br/>
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Measures-6A1B9A?style=for-the-badge)
-![Data Modeling](https://img.shields.io/badge/Data-Modeling-D6007F?style=for-the-badge)
-![Pages](https://img.shields.io/badge/Report%20Pages-3-FF6F1A?style=for-the-badge)
-![Slicers](https://img.shields.io/badge/Interactive-Slicers-780AED?style=for-the-badge)
-![Canvas](https://img.shields.io/badge/Canvas-1920x1080-1A0B3B?style=for-the-badge)
-![Data As Of](https://img.shields.io/badge/Data%20as%20of-09--Dec--2026-D6007F?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-2E7D32?style=for-the-badge)
-![Author](https://img.shields.io/badge/Author-Kavita%20Khushalani-FF6F1A?style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:1A0B3B,100:D6007F&text=%E2%9A%A1%20REPORT%20AT%20A%20GLANCE&fontColor=ffffff&fontSize=24&fontAlignY=50" width="92%" alt="Report at a glance"/>
 
-**🛍️ A 3-page, fully interactive Power BI report that explores Myntra's orders, revenue, products and inventory.**
-
-### 🧭 Quick Navigation
-
-[🌟 Overview](#-project-overview) &nbsp;|&nbsp; [🎞️ Sample Output](#️-sample-output) &nbsp;|&nbsp; [✨ Features](#-key-features) &nbsp;|&nbsp; [📑 Pages](#-report-pages) &nbsp;|&nbsp; [🗂️ Data Model](#️-data-model) &nbsp;|&nbsp; [🧮 KPIs](#-kpis--measures) &nbsp;|&nbsp; [🎨 Theme](#-design-theme) &nbsp;|&nbsp; [⚙️ How to Open](#️-how-to-open)
+<table>
+<tr>
+<td align="center" width="25%"><h2>📑</h2><h3>3</h3><sub><b>REPORT PAGES</b></sub></td>
+<td align="center" width="25%"><h2>💡</h2><h3>4</h3><sub><b>KPI CARDS</b></sub></td>
+<td align="center" width="25%"><h2>📊</h2><h3>10</h3><sub><b>CHARTS</b></sub></td>
+<td align="center" width="25%"><h2>🎛️</h2><h3>3</h3><sub><b>SLICERS</b></sub></td>
+</tr>
+<tr>
+<td align="center">🧾 <b>1</b><br/><sub>product-wise table</sub></td>
+<td align="center">🗂️ <b>6</b><br/><sub>data tables</sub></td>
+<td align="center">🏙️ <b>City Tier</b><br/><sub>location view</sub></td>
+<td align="center">🕒 <b>09-Dec-2026</b><br/><sub>data as of</sub></td>
+</tr>
+</table>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=PROJECT%20OVERVIEW&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="PROJECT OVERVIEW" width="100%"/>
+> [!IMPORTANT]
+> 🛍️ **One report, three views.** A Home page to navigate, a **Sales Overview** for orders and revenue, and a **Product Analysis** page for products, inventory and order status.
 
-<img src="assets/sec_01.svg" alt="01 Project Overview" width="100%"/>
+> [!TIP]
+> 🎛️ **Use the slicers.** Brand, Category and City Tier slicers filter the Sales Overview page, and clicking any chart cross-filters the other visuals.
 
-## 🌟 Project Overview
+> [!NOTE]
+> 🖼️ Every page uses a **1920 x 1080** canvas set to *Fit to Page* with a custom designed background.
 
-**Myntra Sales & Product Analysis (PR2)** is a 3-page Power BI project that converts raw Myntra order and product data into a clean, interactive **executive dashboard**.
-
-Instead of reading rows of data, a manager can open the report and instantly see **how much is being sold, who is buying, which brands and categories perform best, and how inventory is spread across sizes**.
-
-| 🎯 Item | 📝 Details |
-|---|---|
-| **Project name** | Myntra Sales & Product Analysis (PR2) |
-| **Tool** | Microsoft Power BI Desktop |
-| **Report pages** | Home Page, Sales Overview, Product Analysis |
-| **Canvas size** | 1920 × 1080 (Full HD, Fit to Page) |
-| **Main dimensions** | Brand, Category, City Tier, Order Date, Order Status, Product, Size |
-| **Main metrics** | Total Orders, Total Revenue, Total Products, Total Inventory |
-| **Data as of** | 09-Dec-2026 |
-| **Author** | Kavita Khushalani |
-
-> ✨ **Highlights:** custom home page with navigation buttons • KPI cards • area, bar, column and donut charts • product table • Brand, Category and City Tier slicers • consistent branded theme
-
-### 🎯 Project Objectives
-
-- Build a **single dashboard** that gives a quick business picture of Myntra's sales.
-- Track **orders and revenue month by month** to understand the trend.
-- Compare **brands, categories and city tiers** to find the strongest and weakest areas.
-- Understand the **product catalog, order status and size-wise inventory**.
-- Give users **easy navigation and slicers**, so anyone can explore the data without technical knowledge.
+<details>
+<summary><b>📑 Table of Contents (click to open)</b></summary>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=SAMPLE%20OUTPUT&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="SAMPLE OUTPUT" width="100%"/>
+1. [Project Overview](#overview)
+2. [Home Page](#home)
+3. [Sales Overview](#sales)
+4. [Product Analysis](#product)
+5. [Sample Output](#sample-output)
+6. [Dataset Details](#dataset)
+7. [Design and Theme](#design)
+8. [Key Insights You Can Explore](#insights)
+9. [Tools and How to Use](#tools)
+10. [Conclusion](#conclusion)
 
-<img src="assets/sec_02.svg" alt="02 Sample Output" width="100%"/>
-
-## 🎞️ Sample Output
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=HOME%20PAGE&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="HOME PAGE" width="100%"/>
-
-<img src="assets/page_home.svg" alt="Home Page" width="100%"/>
-
-The landing page of the report with a branded gradient header, **Total Revenue** and **Total Orders** KPI cards and two navigation cards. Clicking **Open Report →** takes the user straight to Sales Overview or Product Analysis.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=SALES%20OVERVIEW&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="SALES OVERVIEW" width="100%"/>
-
-<img src="assets/page_sales.svg" alt="Sales Overview" width="100%"/>
-
-Shows how much is selling and where: KPI cards, monthly order and revenue trends, orders by category and brand, and orders by city tier. Brand, Category and City Tier slicers filter the whole page.
+</details>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=PRODUCT%20ANALYSIS&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="PRODUCT ANALYSIS" width="100%"/>
+<a id="overview"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:D6007F&text=%F0%9F%9A%80%20%20PROJECT%20OVERVIEW&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🚀  PROJECT OVERVIEW"/>
 
-<img src="assets/page_product.svg" alt="Product Analysis" width="100%"/>
+<div align="center">
 
-Shows what is selling and what is in stock: products by category, inventory by size, revenue by brand and city tier, order status split, and a product-wise table with orders and revenue.
+![Dataset](https://img.shields.io/badge/Dataset-Myntra%20Orders-D6007F?style=for-the-badge&labelColor=1A0B3B) ![Visuals](https://img.shields.io/badge/Visuals-4%20KPI%20%2B%2010%20Charts-FF6F1A?style=for-the-badge&labelColor=1A0B3B) ![Slicers](https://img.shields.io/badge/Slicers-3-780AED?style=for-the-badge&labelColor=1A0B3B) ![Pages](https://img.shields.io/badge/Pages-3-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
 
-<br/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=KEY%20FEATURES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="KEY FEATURES" width="100%"/>
+This is an interactive **Power BI report** built on **Myntra** order, product and inventory data. It turns raw tables into an easy-to-read story with three parts: a designed **home page**, a **sales dashboard** for orders and revenue, and a **product dashboard** for catalog, inventory and order status.
 
-<img src="assets/sec_03.svg" alt="03 Key Features" width="100%"/>
+### 🔭 Questions this report answers
 
-## ✨ Key Features
+| | Question | Where to look |
+|:-:|---|---|
+| 💰 | How many **orders** and how much **revenue** do we have? | 🏠 Home and 📊 Sales Overview KPI cards |
+| 📈 | How do **orders and revenue** change month by month? | 📊 Area charts |
+| 🏷️ | Which **brands and categories** sell the most? | 📊 Bar and column charts |
+| 🏙️ | Which **city tiers** bring the most orders and revenue? | 📊 Donut chart and 📦 column chart |
+| 📏 | Which **sizes** hold the most inventory? | 📦 Inventory chart |
+| 🚚 | What is the split of orders by **status**? | 📦 Order status donut |
+| 🛒 | Which **products** perform best? | 📦 Product-wise table |
 
-| | Feature | What it does |
-|---|---|---|
-| 🏠 | **Custom Home Page** | A menu-style landing page with KPI cards and large navigation cards |
-| 🔘 | **Button Navigation** | Action buttons move the user between pages without using tabs |
-| 🎛️ | **Interactive Slicers** | Filter by **Brand**, **Category** and **City Tier** |
-| 📈 | **Trend Analysis** | Area charts for monthly orders and monthly revenue |
-| 🍩 | **Donut Charts** | Share of orders by city tier and order status, share of products by category |
-| 📊 | **Bar and Column Charts** | Compare brands, categories, sizes and city tiers |
-| 🧾 | **Product Table** | Product name, brand, category, orders and revenue in one place |
-| 🔗 | **Cross-Filtering** | Click any chart element and the other visuals update |
-| 🎨 | **Custom Branded Design** | Full-page background images, gradient header and matching icons |
-| 💡 | **KPI Cards** | Big, readable cards for the most important numbers |
+### 🎯 Objectives
 
-<br/>
+| ✔ | Goal |
+|:-:|---|
+| 🎨 | Build a **professional, themed dashboard** that any business user can read |
+| 📏 | Track the core measures: **Total Orders, Total Revenue, Total Products and Inventory** |
+| ⚖️ | Compare performance by **Brand, Category and City Tier** |
+| 🔍 | Give a **product-wise table** for drill-down and verification |
+| 🧭 | Add **navigation buttons and slicers** so the report feels like a small app |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=REPORT%20PAGES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="REPORT PAGES" width="100%"/>
-
-<img src="assets/sec_04.svg" alt="04 Report Pages" width="100%"/>
-
-## 📑 Report Pages
-
-### 🧭 Navigation Map
+### 🗂️ Report Flow
 
 ```mermaid
 flowchart LR
-    H([🏠 HOME PAGE]):::home --> S([📊 SALES OVERVIEW]):::sales
-    H --> P([📦 PRODUCT ANALYSIS]):::prod
+    H["🏠 HOME<br/>Landing and navigation"]:::home --> S["📊 SALES OVERVIEW<br/>2 KPIs · 5 charts · 3 slicers"]:::sales
+    H --> P["📦 PRODUCT ANALYSIS<br/>5 charts · product table"]:::prod
     S <--> P
-    classDef home fill:#1A0B3B,stroke:#D6007F,stroke-width:2px,color:#ffffff
-    classDef sales fill:#6A1B9A,stroke:#D6007F,stroke-width:2px,color:#ffffff
-    classDef prod fill:#D6007F,stroke:#FF6F1A,stroke-width:2px,color:#ffffff
+    classDef home fill:#1A0B3B,stroke:#FF6F1A,color:#ffffff,stroke-width:2px
+    classDef sales fill:#6A1B9A,stroke:#D6007F,color:#ffffff,stroke-width:2px
+    classDef prod fill:#D6007F,stroke:#FF6F1A,color:#ffffff,stroke-width:2px
 ```
 
-### 🏠 Page 1: HOME PAGE
+| # | Page | Purpose | Main Elements |
+|:-:|---|---|---|
+| 1 | 🏠 **HOME** | Landing and navigation hub | Designed background, 2 KPI cards, 2 navigation cards |
+| 2 | 📊 **SALES OVERVIEW** | How much is selling and where | 2 KPI cards, 5 charts, 3 slicers, page button |
+| 3 | 📦 **PRODUCT ANALYSIS** | What is selling and what is in stock | 5 charts, product table, page button |
 
-The entry point of the report. It welcomes the user with the message **"Select a report to explore"**.
+### ✨ Key Features
+
+| | Feature | What it does |
+|---|---|---|
+| 🏠 | **Custom Home Page** | Menu-style landing page with KPI cards and large navigation cards |
+| 🔘 | **Button Navigation** | Action buttons move the user between pages |
+| 🎛️ | **Interactive Slicers** | Filter by Brand, Category and City Tier |
+| 📈 | **Trend Analysis** | Monthly area charts for orders and revenue |
+| 🍩 | **Donut Charts** | Share of orders by city tier and status, share of products by category |
+| 🧾 | **Product Table** | Product, brand, category, orders and revenue together |
+| 🔗 | **Cross-Filtering** | Click a chart element and other visuals update |
+| 🎨 | **Branded Design** | Gradient header, custom icons and full-page backgrounds |
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="home"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:D6007F,100:1A0B3B&text=%F0%9F%8F%A0%20%20HOME%20PAGE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🏠  HOME PAGE"/>
+
+<div align="center">
+
+![Page](https://img.shields.io/badge/Page-1%20of%203-D6007F?style=for-the-badge&labelColor=1A0B3B) ![Role](https://img.shields.io/badge/Role-Navigation%20Hub-FF6F1A?style=for-the-badge&labelColor=1A0B3B) ![Cards](https://img.shields.io/badge/Cards-2%20KPI%20%2B%202%20Navigation-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
+
+</div>
+
+The landing page welcomes the user with **"Select a report to explore"** and works as the **navigation hub**.
 
 | Element | Details |
 |---|---|
-| 🕒 Header | Project title, *Home / Executive Dashboard* and the **Data as of** date |
-| 💰 KPI card | **Total Revenue** |
-| 🛒 KPI card | **Total Orders** |
-| 📊 Navigation card | **Sales Overview**: Total Revenue and Total Orders, Orders by Category, Brand and City Tier, filters |
-| 📦 Navigation card | **Product Analysis**: Total Products, Inventory by Size, Revenue by Brand and City Tier, product table and order status |
-| 🔘 Buttons | **Open Report →** for both pages |
-| 🧾 Footer | *Myntra Sales & Product Analysis | Power BI Project PR2 | Created by Kavita Khushalani* |
+| 🕒 **Header** | Project title, *Home / Executive Dashboard* and the **Data as of** date |
+| 💰 **KPI card** | Total Revenue |
+| 🛒 **KPI card** | Total Orders |
+| 📊 **Navigation card** | **Sales Overview**: revenue and orders, orders by category, brand and city tier, filters |
+| 📦 **Navigation card** | **Product Analysis**: total products, inventory by size, revenue by brand and city tier, product table, order status |
+| 🔘 **Buttons** | **Open Report →** for both pages |
+| 🧾 **Footer** | Myntra Sales &amp; Product Analysis, Power BI Project PR2, Created by Kavita Khushalani |
 
-### 📊 Page 2: SALES OVERVIEW
+> [!TIP]
+> Start here. Click a card on the home page and the report jumps straight to that page.
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="sales"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:6A1B9A,100:D6007F&text=%F0%9F%93%8A%20%20SALES%20OVERVIEW&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📊  SALES OVERVIEW"/>
+
+<div align="center">
+
+![KPI Cards](https://img.shields.io/badge/KPI%20Cards-2-D6007F?style=for-the-badge&labelColor=1A0B3B) ![Charts](https://img.shields.io/badge/Charts-5-FF6F1A?style=for-the-badge&labelColor=1A0B3B) ![Slicers](https://img.shields.io/badge/Slicers-3-780AED?style=for-the-badge&labelColor=1A0B3B) ![Theme](https://img.shields.io/badge/Theme-Purple%20to%20Orange-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
+
+</div>
 
 **Goal:** understand *how much* is selling and *where*.
 
-| Visual | Type | Fields used |
-|---|---|---|
-| Total Orders | KPI card | `Total Orders` |
-| Total Revenue | KPI card | `Revenue Cr` (revenue in crores) with a comparison line |
-| Orders trend | Area chart | `Order_Date` (Month) × `Total Orders` |
-| Revenue trend | Area chart | `Order Date Corrected` (Month) × `Total Revenue` |
-| Orders by Category | Clustered column chart | `Category` × `Total Orders` |
-| Orders by Brand | Clustered bar chart | `Brand_Name` × `Total Orders` |
-| Total Orders by City Tier | Donut chart | `City_Tier` × `Total Orders` |
-| Brand filter | Slicer | `Brand_Name` |
-| Category filter | Slicer | `Category` |
-| City Tier filter | Slicer | `City_Tier` |
-| Page navigation | Button | **PAGE 2** → Product Analysis |
+### 🔹 KPI Cards
 
-### 📦 Page 3: PRODUCT ANALYSIS
+<table>
+<tr>
+<td align="center" width="50%">🛒<br/><b>Total Orders</b><br/><sub>Total Orders measure</sub></td>
+<td align="center" width="50%">💰<br/><b>Total Revenue</b><br/><sub>Revenue in crores (Revenue Cr)</sub></td>
+</tr>
+</table>
+
+### 🔹 Charts
+
+| Chart | Type | Fields | What it tells you |
+|---|:-:|---|---|
+| **Orders trend** | 📈 Area | Order Date (Month), Total Orders | How orders move month by month |
+| **Revenue trend** | 📈 Area | Order Date Corrected (Month), Total Revenue | How revenue moves month by month |
+| **Orders by Category** | 📊 Column | Category, Total Orders | Which categories get the most orders |
+| **Orders by Brand** | 📊 Bar | Brand_Name, Total Orders | Brand comparison by orders |
+| **Orders by City Tier** | 🍩 Donut | City_Tier, Total Orders | Share of orders from each city tier |
+
+### 🔹 Slicers (Filters)
+
+| Slicer | Field | Use |
+|---|---|---|
+| 🏷️ **Brand** | `Brand_Name` | Focus on one or more brands |
+| 👗 **Category** | `Category` | Focus on a product category |
+| 🏙️ **City Tier** | `City_Tier` | Compare Tier 1, 2 and 3 cities |
+
+> [!NOTE]
+> The **PAGE 2** button on this page takes the user to **Product Analysis**.
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="product"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:D6007F,100:FF6F1A&text=%F0%9F%93%A6%20%20PRODUCT%20ANALYSIS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📦  PRODUCT ANALYSIS"/>
+
+<div align="center">
+
+![Charts](https://img.shields.io/badge/Charts-5-D6007F?style=for-the-badge&labelColor=1A0B3B) ![Table](https://img.shields.io/badge/Table-Product%20wise-FF6F1A?style=for-the-badge&labelColor=1A0B3B) ![Focus](https://img.shields.io/badge/Focus-Products%20%26%20Inventory-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
+
+</div>
 
 **Goal:** understand *what* is selling and *what is in stock*.
 
-| Visual | Type | Fields used |
-|---|---|---|
-| Total Products | Donut chart | `Category` × `Total Products` |
-| Total Inventory | Clustered column chart | `size` × Sum of `inventory` |
-| Total Revenue by City Tier | Clustered column chart | `City_Tier` × `Total Revenue` |
-| Revenue by Brand | Clustered bar chart | `Brand_Name` × `Total Revenue` |
-| Total Orders by Order Status | Donut chart | `Order_Status` × `Total Orders` |
-| Product-wise table | Table | `Product_Name`, `Brand_Name`, `Category`, `Total Orders`, `Total Revenue` |
-| Page navigation | Button | Back to Sales Overview |
+### 🔹 Charts and Table
+
+| Visual | Type | Fields | What it tells you |
+|---|:-:|---|---|
+| **Total Products** | 🍩 Donut | Category, Total Products | Product share by category |
+| **Total Inventory** | 📊 Column | size, Sum of inventory | Stock available in each size |
+| **Revenue by City Tier** | 📊 Column | City_Tier, Total Revenue | Which city tier earns the most |
+| **Revenue by Brand** | 📊 Bar | Brand_Name, Total Revenue | Brand comparison by revenue |
+| **Orders by Order Status** | 🍩 Donut | Order_Status, Total Orders | Split of delivered, cancelled and other statuses |
+| **Product-wise table** | 🧾 Table | Product_Name, Brand_Name, Category, Total Orders, Total Revenue | Detailed product view |
+
+> [!TIP]
+> Use this page to find top-selling products and to check which sizes have the most stock.
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=DATA%20MODEL&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="DATA MODEL" width="100%"/>
+<a id="sample-output"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:FF6F1A,100:D6007F&text=%F0%9F%93%A4%20%20SAMPLE%20OUTPUT&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📤  SAMPLE OUTPUT"/>
 
-<img src="assets/sec_05.svg" alt="05 Data Model" width="100%"/>
+<br/>
 
-## 🗂️ Data Model
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:1A0B3B,100:D6007F&text=%F0%9F%8F%A0%20%20HOME%20PAGE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🏠  HOME PAGE"/>
+
+<div align="center"><sub>Branded landing page with KPI cards and the <b>Open Report →</b> navigation cards.</sub></div>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:6A1B9A,100:D6007F&text=%F0%9F%93%8A%20%20SALES%20OVERVIEW&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📊  SALES OVERVIEW"/>
+
+<div align="center"><sub>Orders and revenue trends, brand and category comparison, city tier share and three slicers.</sub></div>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:D6007F,100:FF6F1A&text=%F0%9F%93%A6%20%20PRODUCT%20ANALYSIS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📦  PRODUCT ANALYSIS"/>
+
+<div align="center"><sub>Products, inventory by size, revenue by brand and city tier, order status and the product table.</sub></div>
+
+<br/>
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="dataset"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:D6007F&text=%F0%9F%97%83%EF%B8%8F%20%20DATASET%20DETAILS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🗃️  DATASET DETAILS"/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>6</h3><sub>DATA TABLES</sub></td>
+<td align="center" width="25%"><h3>3</h3><sub>SEASONAL ORDER TABLES</sub></td>
+<td align="center" width="25%"><h3>1</h3><sub>PRODUCT CATALOG</sub></td>
+<td align="center" width="25%"><h3>1</h3><sub>SIZE INVENTORY</sub></td>
+</tr>
+</table>
+
+</div>
 
 | Table | Purpose | Key columns used |
 |---|---|---|
-| 🧾 `myntra_orders_master` | Main **fact table** with every order | `Brand_Name`, `Category`, `City_Tier`, `Order_Date`, `Order Date Corrected`, `Order_Status` |
-| 🛒 `myntra_product_catalog` | **Product dimension** | `Product_Name`, `Brand_Name`, `Category` |
-| 📏 `size_inventory` | Inventory by product size | `size`, `inventory` |
-| 🎉 `myntra_festive_orders` | Festive-season orders | Used for the `Revenue Cr` measure |
+| 🧾 `myntra_orders_master` | Main **fact table** with every order | Brand_Name, Category, City_Tier, Order_Date, Order Date Corrected, Order_Status |
+| 🛒 `myntra_product_catalog` | Product details | Product_Name, Brand_Name, Category |
+| 📏 `size_inventory` | Inventory by size | size, inventory |
+| 🎉 `myntra_festive_orders` | Festive-season orders | Used for the Revenue Cr measure |
 | ☀️ `myntra_summer_orders` | Summer-season orders | Seasonal analysis |
 | ❄️ `myntra_winter_orders` | Winter-season orders | Seasonal analysis |
 
-**Data preparation notes**
-- A corrected order-date column (`Order Date Corrected`) is used for the revenue trend.
-- Date hierarchy (Year, Quarter, Month, Day) is used to show monthly trends.
-- Text columns such as brand, category and city tier are used as slicers and chart axes.
+<details>
+<summary><b>🧮 KPIs and Measures (click to expand)</b></summary>
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=KPIs%20%26%20MEASURES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="KPIs & MEASURES" width="100%"/>
-
-<img src="assets/sec_06.svg" alt="06 KPIs and Measures" width="100%"/>
-
-## 🧮 KPIs & Measures
 
 | Measure | Where it is used | Meaning |
 |---|---|---|
-| `Total Orders` | Cards, area chart, column, bar and donut charts, table | Number of orders for the current filter selection |
+| `Total Orders` | Cards, area chart, bar, column and donut charts, table | Number of orders for the current filter selection |
 | `Total Revenue` | Area chart, bar and column charts, table | Total sales value for the current filter selection |
-| `Revenue Cr` | Revenue KPI card | Revenue displayed in **crores** for easy reading |
+| `Revenue Cr` | Revenue KPI card | Revenue shown in **crores** for easy reading |
 | `Total Products` | Product donut chart | Number of products in the catalog |
 | Sum of `inventory` | Inventory column chart | Stock available for each size |
 
+</details>
+
+<details>
+<summary><b>⚙️ Data Model and Preparation (click to expand)</b></summary>
+
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=DESIGN%20THEME&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="DESIGN THEME" width="100%"/>
+- `myntra_orders_master` is the main table and feeds most visuals.
+- A corrected order-date column (**Order Date Corrected**) is used for the revenue trend.
+- Power BI's date hierarchy (Year, Quarter, Month, Day) is used for the monthly charts.
+- Text columns such as Brand, Category and City Tier are used as slicers and chart axes.
+- Seasonal tables (festive, summer, winter) are available for season-wise analysis.
 
-<img src="assets/sec_07.svg" alt="07 Design Theme" width="100%"/>
+</details>
 
-## 🎨 Design Theme
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
-The whole report follows one **purple → magenta → orange** gradient inspired by Myntra's brand style, with a deep navy panel and a clean white working area.
+<br/>
+
+<a id="design"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%A8%20%20DESIGN%20%26%20THEME&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎨  DESIGN & THEME"/>
+
+The report uses a custom **purple, magenta and orange** gradient theme inspired by Myntra's brand look, on a deep navy navigation panel with white working areas.
+
+<div align="center">
+
+![Royal Purple](https://img.shields.io/badge/Royal%20Purple-%236A1B9A?style=for-the-badge&labelColor=6A1B9A)
+![Electric Violet](https://img.shields.io/badge/Electric%20Violet-%23780AED?style=for-the-badge&labelColor=780AED)
+![Myntra Magenta](https://img.shields.io/badge/Myntra%20Magenta-%23D6007F?style=for-the-badge&labelColor=D6007F)
+![Sunset Orange](https://img.shields.io/badge/Sunset%20Orange-%23FF6F1A?style=for-the-badge&labelColor=FF6F1A)
+![Midnight Navy](https://img.shields.io/badge/Midnight%20Navy-%231A0B3B?style=for-the-badge&labelColor=1A0B3B)
+![Fresh Green](https://img.shields.io/badge/Fresh%20Green-%232E7D32?style=for-the-badge&labelColor=2E7D32)
+
+</div>
 
 | Colour | Hex | Used for |
 |---|---|---|
-| Royal Purple | ![6A1B9A](https://img.shields.io/badge/-%236A1B9A-6A1B9A?style=for-the-badge) | Gradient start, Sales Overview accents |
-| Electric Violet | ![780AED](https://img.shields.io/badge/-%23780AED-780AED?style=for-the-badge) | Active page button, highlights |
-| Myntra Magenta | ![D6007F](https://img.shields.io/badge/-%23D6007F-D6007F?style=for-the-badge) | Main brand colour, headings, buttons |
-| Sunset Orange | ![FF6F1A](https://img.shields.io/badge/-%23FF6F1A-FF6F1A?style=for-the-badge) | Gradient end, Product Analysis accents |
-| Midnight Navy | ![1A0B3B](https://img.shields.io/badge/-%231A0B3B-1A0B3B?style=for-the-badge) | Navigation panel and footer |
-| Fresh Green | ![2E7D32](https://img.shields.io/badge/-%232E7D32-2E7D32?style=for-the-badge) | Accent stripe on the home KPI card |
+| 🟣 Royal Purple | `#6A1B9A` | Gradient start, Sales Overview accents |
+| 🔮 Electric Violet | `#780AED` | Active page button, highlights |
+| 🌸 Myntra Magenta | `#D6007F` | Main brand colour, headings, buttons |
+| 🟠 Sunset Orange | `#FF6F1A` | Gradient end, Product Analysis accents |
+| 🌃 Midnight Navy | `#1A0B3B` | Navigation panel and footer |
+| 🟢 Fresh Green | `#2E7D32` | Accent stripe on the home KPI card |
 
 **Design decisions**
-- 🖼️ Custom full-page backgrounds (1920 × 1080) with a gradient header and left navigation look.
-- 🔘 Buttons and icons designed to match the theme on every page.
-- 📐 The same layout on both report pages, so users never feel lost.
-- 🕒 A **Data as of** date in the header for trust and clarity.
+- 🖼️ Custom full-page backgrounds (1920 x 1080) with a gradient header and left navigation look.
+- 🧩 Custom icons (cart, rupee, label, product cube, sales chart) are used on cards and buttons.
+- 📐 Same layout on both report pages, so users never feel lost.
+- 🕒 A **Data as of** date is shown in the header for clarity.
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=BUSINESS%20QUESTIONS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="BUSINESS QUESTIONS" width="100%"/>
-
-<img src="assets/sec_08.svg" alt="08 Business Questions Answered" width="100%"/>
-
-## 🔍 Business Questions Answered
-
-- 💰 How much revenue and how many orders do we have overall?
-- 📈 How do orders and revenue move month by month?
-- 🏆 Which brands get the most orders and the most revenue?
-- 👗 Which categories have the highest order share?
-- 🏙️ Which city tier contributes the most orders and revenue?
-- 🚚 What is the split of orders by status (for example delivered and cancelled)?
-- 📏 Which sizes hold the most inventory?
-- 🛒 Which products bring in the most orders and revenue?
-- 🎉 How do festive, summer and winter orders compare?
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=INSIGHTS%20YOU%20CAN%20EXPLORE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="INSIGHTS YOU CAN EXPLORE" width="100%"/>
-
-### 🔍 Insights You Can Explore
+<a id="insights"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:FF6F1A,100:D6007F&text=%F0%9F%92%A1%20%20KEY%20INSIGHTS%20YOU%20CAN%20EXPLORE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="💡  KEY INSIGHTS YOU CAN EXPLORE"/>
 
 - 📈 Month-by-month trend of orders and revenue
 - 🏆 Top brands by orders and by revenue
-- 🗺️ Which city tier contributes the most to revenue
+- 🏙️ Which city tier contributes the most to orders and revenue
 - 👗 Category-wise order share
 - 📏 Which sizes hold the most inventory
 - 🚚 Share of delivered, cancelled and other order statuses
+- 🛒 Best-performing products in the product table
 - 🎉 Festive vs summer vs winter order behaviour
 
-<br/>
+> [!NOTE]
+> Open the report in Power BI Desktop and use the slicers to see the exact numbers for each brand, category and city tier.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=HOW%20TO%20OPEN&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="HOW TO OPEN" width="100%"/>
-
-<img src="assets/sec_09.svg" alt="09 How to Open" width="100%"/>
-
-## ⚙️ How to Open
-
-1. 📥 Download **`Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix`** from this repository.
-2. 💻 Open it in the latest **Power BI Desktop**, because the file uses the newer report format.
-3. 🔄 Click **Refresh** if Power BI asks to reload the data.
-4. 🏠 Start on the **HOME PAGE** and use **Open Report →** to move between pages.
-5. 🎛️ Use the **Brand, Category and City Tier** slicers to filter the dashboard.
-6. 🖱️ Click on any chart element to cross-filter the other visuals.
-
-> 💡 **Tip:** Press `Ctrl` + click on a button in Power BI Desktop to follow the navigation link.
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=PROJECT%20STRUCTURE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="PROJECT STRUCTURE" width="100%"/>
+<a id="tools"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:6A1B9A&text=%F0%9F%9B%A0%EF%B8%8F%20%20TOOLS%20%26%20HOW%20TO%20USE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🛠️  TOOLS & HOW TO USE"/>
 
-<img src="assets/sec_10.svg" alt="10 Project Structure" width="100%"/>
+<div align="center">
 
-## 📁 Project Structure
+![Power BI Desktop](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures-6A1B9A?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-Cleaning-D6007F?style=for-the-badge)
+![Data Model](https://img.shields.io/badge/Data-Modeling-FF6F1A?style=for-the-badge)
+![Navigation](https://img.shields.io/badge/Navigation-Buttons-780AED?style=for-the-badge)
+![Slicers](https://img.shields.io/badge/Slicers-Brand%20%7C%20Category%20%7C%20Tier-1A0B3B?style=for-the-badge&labelColor=D6007F)
+
+</div>
+
+### 🚀 How to Use
+
+| Step | Action |
+|:-:|---|
+| 1️⃣ | Download or clone this repository |
+| 2️⃣ | Open **`Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix`** in the latest **Power BI Desktop** |
+| 3️⃣ | Start on the **HOME** page and use **Open Report →** to move between pages |
+| 4️⃣ | Use the **Brand, Category and City Tier** slicers to explore the data |
+| 5️⃣ | Open **PRODUCT ANALYSIS** to check products, inventory and order status |
+
+### 📁 Project Structure
 
 ```text
 📦 Myntra-Sales-Product-Analysis-PR2
- ┣ 📄 Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix
- ┣ 📄 README.md
- ┣ 📁 assets            ← README banners (keep this folder with README)
- ┗ 📁 images            ← your dashboard screenshots
-    ┣ 🖼️ home_page.png
-    ┣ 🖼️ sales_overview.png
-    ┗ 🖼️ product_analysis.png
+ ┣ 📜 Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix   ← Power BI report
+ ┣ 📂 screenshots
+ ┃ ┣ 🖼️ 01_home_page.png
+ ┃ ┣ 🖼️ 02_sales_overview.png
+ ┃ ┗ 🖼️ 03_product_analysis.png
+ ┗ 📜 README.md
 ```
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=TOOLS%20%26%20SKILLS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="TOOLS & SKILLS" width="100%"/>
-
-<img src="assets/sec_11.svg" alt="11 Tools and Skills" width="100%"/>
-
-## 🧰 Tools & Skills
-
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Measures-6A1B9A?style=flat-square)
-![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Cleaning-D6007F?style=flat-square)
-![Data Modeling](https://img.shields.io/badge/Data%20Modeling-Tables%20%26%20Relationships-FF6F1A?style=flat-square)
-![Visualization](https://img.shields.io/badge/Visualization-Charts%20%26%20KPIs-780AED?style=flat-square)
-![UI/UX](https://img.shields.io/badge/Report%20Design-Custom%20Theme-1A0B3B?style=flat-square)
-![Navigation](https://img.shields.io/badge/Navigation-Buttons%20%26%20Slicers-2E7D32?style=flat-square)
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=LEARNINGS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="LEARNINGS" width="100%"/>
+<a id="conclusion"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%AF%20%20CONCLUSION&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎯  CONCLUSION"/>
 
-<img src="assets/sec_12.svg" alt="12 Learnings" width="100%"/>
+This project shows how plain order tables can become a clear, interactive business story in Power BI. The report makes it easy to track **orders and revenue**, compare **brands, categories and city tiers**, and understand **products, inventory and order status** in one place.
 
-## 📚 Learnings
+Along the way the project covered the full Power BI workflow: **data modelling, DAX measures, KPI design, chart selection, slicers, cross-filtering, navigation, theming and custom icons**.
 
-- Designing a **multi-page report** with a clear home page and navigation.
-- Creating **DAX measures** that react to slicers and cross-filtering.
-- Choosing the **right chart** for each question (trend, comparison, share).
-- Using a **consistent colour theme** and custom backgrounds for a professional look.
-- Working with **multiple tables** (orders, catalog, inventory, seasonal data).
+### 📚 What I Learned
+
+- Designing a **multi-page report** with a clear home page and navigation
+- Creating **DAX measures** that react to slicers
+- Choosing the **right chart** for each question (trend, comparison, share)
+- Using a **consistent colour theme** for a professional look
+
+### 🔭 Future Improvements
+
+- [ ] Add **drill-through** from brand to product details
+- [ ] Add **month-over-month and year-over-year growth** cards
+- [ ] Add a **profit and discount analysis** page
+- [ ] Publish to **Power BI Service** with scheduled refresh
+- [ ] Create a **mobile layout** for the report
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=FUTURE%20SCOPE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="FUTURE SCOPE" width="100%"/>
+<a id="feedback"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:FF6F1A&text=%F0%9F%92%AC%20%20FEEDBACK&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="💬  FEEDBACK"/>
 
-<img src="assets/sec_13.svg" alt="13 Future Scope" width="100%"/>
+Your feedback helps this project get better. 💜
 
-## 🚀 Future Scope
+| | How you can help |
+|:-:|---|
+| ⭐ | Liked it? **Star the repository** |
+| 🐞 | Found a mistake? **Open an issue** |
+| 💡 | Have an idea for a new chart, page or KPI? **Share a suggestion** |
+| 🔀 | Want to improve it? **Fork the repo and send a pull request** |
 
-- [ ] Drill-through from brand to product details
-- [ ] Year-over-year and month-over-month growth cards
-- [ ] Profit and discount analysis page
-- [ ] Customer and repeat-purchase analysis
-- [ ] Publish to Power BI Service with scheduled refresh
-- [ ] Mobile layout for the report
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <div align="center">
 
-### 👩‍💻 Created by **Kavita Khushalani**
+![Author](https://img.shields.io/badge/Author-Kavita%20Khushalani-D6007F?style=for-the-badge&logo=powerbi&logoColor=white)
+![Built with](https://img.shields.io/badge/Built%20with-Power%20BI-1A0B3B?style=for-the-badge&labelColor=6A1B9A)
+![Made with love](https://img.shields.io/badge/Made%20with-%F0%9F%92%9C-FF6F1A?style=for-the-badge&labelColor=1A0B3B)
 
-![Made with Power BI](https://img.shields.io/badge/Made%20with-Power%20BI-D6007F?style=for-the-badge&logo=powerbi&logoColor=white)
-![Project](https://img.shields.io/badge/Project-PR2-FF6F1A?style=for-the-badge)
-![Theme](https://img.shields.io/badge/Theme-Purple%20%7C%20Magenta%20%7C%20Orange-6A1B9A?style=for-the-badge)
+<sub>Made with 💜 using Power BI</sub>
 
-⭐ *If you liked this project, give it a star!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=120&section=footer" alt="footer" width="100%"/>
-
-<img src="assets/footer_wave.svg" alt="Thank you" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF6F1A,50:D6007F,100:1A0B3B&section=footer&reversal=true" width="100%" alt="footer"/>
 
 </div>
