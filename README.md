@@ -540,8 +540,7 @@ Your feedback helps this project get better. 💜
 </div>
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:6A1B9A,50:D6007F,100:FF6F1A&text=%F0%9F%99%8F%20%20THANK%20YOU%20FOR%20VISITING&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Thank you for visiting"/>
+ 
 
 <div align="center">
 
