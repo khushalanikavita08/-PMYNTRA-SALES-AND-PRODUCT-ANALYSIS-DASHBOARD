@@ -2,7 +2,13 @@
 <a id="top"></a>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=290&color=0:1A0B3B,45:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20DASHBOARD&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20%26%20PRODUCT%20ANALYTICS%20%C2%B7%20PR2&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Myntra Sales Dashboard banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:6A1B9A,50:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20AND%20PRODUCT%20ANALYSIS&fontColor=ffffff&fontSize=44&fontAlign=50&fontAlignY=42&desc=POWER%20BI%20EXECUTIVE%20DASHBOARD%20%C2%B7%20PROJECT%20PR2&descSize=20&descAlignY=72&descAlign=50" width="100%" alt="Myntra Sales and Product Analysis"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:1A0B3B,45:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20DASHBOARD&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20AND%20PRODUCT%20ANALYTICS%20%C2%B7%20PR2&descSize=22&descAlignY=58&animation=twinkling" width="100%" alt="Myntra Sales Dashboard banner"/>
+
+![Chip1](https://img.shields.io/badge/%F0%9F%9B%8D%EF%B8%8F-EXECUTIVE%20DASHBOARD-D6007F?style=for-the-badge&labelColor=1A0B3B) ![Chip2](https://img.shields.io/badge/%F0%9F%93%91-3%20PAGES-FF6F1A?style=for-the-badge&labelColor=1A0B3B) ![Chip3](https://img.shields.io/badge/%F0%9F%8E%9B%EF%B8%8F-BRAND%20%C2%B7%20CATEGORY%20%C2%B7%20CITY%20TIER-780AED?style=for-the-badge&labelColor=1A0B3B) ![Chip4](https://img.shields.io/badge/%F0%9F%95%92-DATA%20AS%20OF%2009--DEC--2026-6A1B9A?style=for-the-badge&labelColor=1A0B3B)
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=D6007F&center=true&vCenter=true&width=760&lines=Myntra+orders+turned+into+one+clean+story;Revenue+%C2%B7+Orders+%C2%B7+Brands+%C2%B7+City+Tiers;Analyze+%E2%80%A2+Visualize+%E2%80%A2+Grow" alt="Typing animation"/>
 
@@ -147,7 +153,13 @@ flowchart LR
 | 🔗 | **Cross-Filtering** | Click a chart element and other visuals update |
 | 🎨 | **Branded Design** | Gradient header, custom icons and full-page backgrounds |
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -175,7 +187,13 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 > [!TIP]
 > Start here. Click a card on the home page and the report jumps straight to that page.
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -220,7 +238,13 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 > [!NOTE]
 > The **PAGE 2** button on this page takes the user to **Product Analysis**.
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -249,7 +273,13 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 > [!TIP]
 > Use this page to find top-selling products and to check which sizes have the most stock.
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -275,7 +305,13 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 <div align="center"><sub>Products, inventory by size, revenue by brand and city tier, order status and the product table.</sub></div>
 
 <br/>
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -332,12 +368,18 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 </details>
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
 <a id="design"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%A8%20%20DESIGN%20%26%20THEME&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎨  DESIGN & THEME"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%A8%20%20DESIGN%20AND%20THEME&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎨  DESIGN & THEME"/>
 
 The report uses a custom **purple, magenta and orange** gradient theme inspired by Myntra's brand look, on a deep navy navigation panel with white working areas.
 
@@ -367,7 +409,13 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
 - 📐 Same layout on both report pages, so users never feel lost.
 - 🕒 A **Data as of** date is shown in the header for clarity.
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -386,12 +434,18 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
 > [!NOTE]
 > Open the report in Power BI Desktop and use the slicers to see the exact numbers for each brand, category and city tier.
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
 <a id="tools"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:6A1B9A&text=%F0%9F%9B%A0%EF%B8%8F%20%20TOOLS%20%26%20HOW%20TO%20USE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🛠️  TOOLS & HOW TO USE"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:1A0B3B,100:6A1B9A&text=%F0%9F%9B%A0%EF%B8%8F%20%20TOOLS%20AND%20HOW%20TO%20USE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🛠️  TOOLS & HOW TO USE"/>
 
 <div align="center">
 
@@ -426,7 +480,13 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
  ┗ 📜 README.md
 ```
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -452,7 +512,13 @@ Along the way the project covered the full Power BI workflow: **data modelling, 
 - [ ] Publish to **Power BI Service** with scheduled refresh
 - [ ] Create a **mobile layout** for the report
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
 
@@ -468,9 +534,17 @@ Your feedback helps this project get better. 💜
 | 💡 | Have an idea for a new chart, page or KPI? **Share a suggestion** |
 | 🔀 | Want to improve it? **Fork the repo and send a pull request** |
 
-<div align="right"><a href="#top">⬆️ Back to top</a></div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:6A1B9A,50:D6007F,100:FF6F1A" width="60%" alt="divider"/>
+
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-BACK%20TO%20TOP-D6007F?style=for-the-badge&labelColor=1A0B3B" alt="Back to top"/></a>
+
+</div>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:6A1B9A,50:D6007F,100:FF6F1A&text=%F0%9F%99%8F%20%20THANK%20YOU%20FOR%20VISITING&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Thank you for visiting"/>
 
 <div align="center">
 
@@ -480,6 +554,6 @@ Your feedback helps this project get better. 💜
 
 <sub>Made with 💜 using Power BI</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF6F1A,50:D6007F,100:1A0B3B&section=footer&reversal=true" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FF6F1A,50:D6007F,100:1A0B3B&section=footer&reversal=true&text=THANK%20YOU&fontColor=ffffff&fontSize=60&fontAlignY=62&desc=FOR%20VISITING%20%C2%B7%20MYNTRA%20SALES%20AND%20PRODUCT%20ANALYTICS&descSize=18&descAlignY=80&animation=twinkling" width="100%" alt="Thank you for visiting"/>
 
 </div>
