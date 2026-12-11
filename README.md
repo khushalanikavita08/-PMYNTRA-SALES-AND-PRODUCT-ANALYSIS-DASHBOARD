@@ -58,13 +58,13 @@
 <br/>
 
 > [!IMPORTANT]
-> 🛍️ **One report, three views.** A Home page to navigate, a **Sales Overview** for orders and revenue, and a **Product Analysis** page for products, inventory and order status.
+> 🛍️ *One report, three views.* A Home page to navigate, a *Sales Overview* for orders and revenue, and a *Product Analysis* page for products, inventory and order status.
 
 > [!TIP]
-> 🎛️ **Use the slicers.** Brand, Category and City Tier slicers filter the Sales Overview page, and clicking any chart cross-filters the other visuals.
+> 🎛️ *Use the slicers.* Brand, Category and City Tier slicers filter the Sales Overview page, and clicking any chart cross-filters the other visuals.
 
 > [!NOTE]
-> 🖼️ Every page uses a **1920 x 1080** canvas set to *Fit to Page* with a custom designed background.
+> 🖼️ Every page uses a *1920 x 1080* canvas set to Fit to Page with a custom designed background.
 
 <details>
 <summary><b>📑 Table of Contents (click to open)</b></summary>
@@ -95,33 +95,33 @@
 
 </div>
 
-This is an interactive **Power BI report** built on **Myntra** order, product and inventory data. It turns raw tables into an easy-to-read story with three parts: a designed **home page**, a **sales dashboard** for orders and revenue, and a **product dashboard** for catalog, inventory and order status.
+This is an interactive *Power BI report* built on *Myntra* order, product and inventory data. It turns raw tables into an easy-to-read story with three parts: a designed *home page, a **sales dashboard* for orders and revenue, and a *product dashboard* for catalog, inventory and order status.
 
 ### 🔭 Questions this report answers
 
 | | Question | Where to look |
 |:-:|---|---|
-| 💰 | How many **orders** and how much **revenue** do we have? | 🏠 Home and 📊 Sales Overview KPI cards |
-| 📈 | How do **orders and revenue** change month by month? | 📊 Area charts |
-| 🏷️ | Which **brands and categories** sell the most? | 📊 Bar and column charts |
-| 🏙️ | Which **city tiers** bring the most orders and revenue? | 📊 Donut chart and 📦 column chart |
-| 📏 | Which **sizes** hold the most inventory? | 📦 Inventory chart |
-| 🚚 | What is the split of orders by **status**? | 📦 Order status donut |
-| 🛒 | Which **products** perform best? | 📦 Product-wise table |
+| 💰 | How many *orders* and how much *revenue* do we have? | 🏠 Home and 📊 Sales Overview KPI cards |
+| 📈 | How do *orders and revenue* change month by month? | 📊 Area charts |
+| 🏷️ | Which *brands and categories* sell the most? | 📊 Bar and column charts |
+| 🏙️ | Which *city tiers* bring the most orders and revenue? | 📊 Donut chart and 📦 column chart |
+| 📏 | Which *sizes* hold the most inventory? | 📦 Inventory chart |
+| 🚚 | What is the split of orders by *status*? | 📦 Order status donut |
+| 🛒 | Which *products* perform best? | 📦 Product-wise table |
 
 ### 🎯 Objectives
 
-| ✔ | Goal |
+| ✔️ | Goal |
 |:-:|---|
-| 🎨 | Build a **professional, themed dashboard** that any business user can read |
-| 📏 | Track the core measures: **Total Orders, Total Revenue, Total Products and Inventory** |
-| ⚖️ | Compare performance by **Brand, Category and City Tier** |
-| 🔍 | Give a **product-wise table** for drill-down and verification |
-| 🧭 | Add **navigation buttons and slicers** so the report feels like a small app |
+| 🎨 | Build a *professional, themed dashboard* that any business user can read |
+| 📏 | Track the core measures: *Total Orders, Total Revenue, Total Products and Inventory* |
+| ⚖️ | Compare performance by *Brand, Category and City Tier* |
+| 🔍 | Give a *product-wise table* for drill-down and verification |
+| 🧭 | Add *navigation buttons and slicers* so the report feels like a small app |
 
 ### 🗂️ Report Flow
 
-```mermaid
+mermaid
 flowchart LR
     H["🏠 HOME<br/>Landing and navigation"]:::home --> S["📊 SALES OVERVIEW<br/>2 KPIs · 5 charts · 3 slicers"]:::sales
     H --> P["📦 PRODUCT ANALYSIS<br/>5 charts · product table"]:::prod
@@ -129,26 +129,26 @@ flowchart LR
     classDef home fill:#1A0B3B,stroke:#FF6F1A,color:#ffffff,stroke-width:2px
     classDef sales fill:#6A1B9A,stroke:#D6007F,color:#ffffff,stroke-width:2px
     classDef prod fill:#D6007F,stroke:#FF6F1A,color:#ffffff,stroke-width:2px
-```
+
 
 | # | Page | Purpose | Main Elements |
 |:-:|---|---|---|
-| 1 | 🏠 **HOME** | Landing and navigation hub | Designed background, 2 KPI cards, 2 navigation cards |
-| 2 | 📊 **SALES OVERVIEW** | How much is selling and where | 2 KPI cards, 5 charts, 3 slicers, page button |
-| 3 | 📦 **PRODUCT ANALYSIS** | What is selling and what is in stock | 5 charts, product table, page button |
+| 1 | 🏠 *HOME* | Landing and navigation hub | Designed background, 2 KPI cards, 2 navigation cards |
+| 2 | 📊 *SALES OVERVIEW* | How much is selling and where | 2 KPI cards, 5 charts, 3 slicers, page button |
+| 3 | 📦 *PRODUCT ANALYSIS* | What is selling and what is in stock | 5 charts, product table, page button |
 
 ### ✨ Key Features
 
 | | Feature | What it does |
 |---|---|---|
-| 🏠 | **Custom Home Page** | Menu-style landing page with KPI cards and large navigation cards |
-| 🔘 | **Button Navigation** | Action buttons move the user between pages |
-| 🎛️ | **Interactive Slicers** | Filter by Brand, Category and City Tier |
-| 📈 | **Trend Analysis** | Monthly area charts for orders and revenue |
-| 🍩 | **Donut Charts** | Share of orders by city tier and status, share of products by category |
-| 🧾 | **Product Table** | Product, brand, category, orders and revenue together |
-| 🔗 | **Cross-Filtering** | Click a chart element and other visuals update |
-| 🎨 | **Branded Design** | Gradient header, custom icons and full-page backgrounds |
+| 🏠 | *Custom Home Page* | Menu-style landing page with KPI cards and large navigation cards |
+| 🔘 | *Button Navigation* | Action buttons move the user between pages |
+| 🎛️ | *Interactive Slicers* | Filter by Brand, Category and City Tier |
+| 📈 | *Trend Analysis* | Monthly area charts for orders and revenue |
+| 🍩 | *Donut Charts* | Share of orders by city tier and status, share of products by category |
+| 🧾 | *Product Table* | Product, brand, category, orders and revenue together |
+| 🔗 | *Cross-Filtering* | Click a chart element and other visuals update |
+| 🎨 | *Branded Design* | Gradient header, custom icons and full-page backgrounds |
 
 <div align="center">
 
@@ -169,17 +169,17 @@ flowchart LR
 
 </div>
 
-The landing page welcomes the user with **"Select a report to explore"** and works as the **navigation hub**.
+The landing page welcomes the user with *"Select a report to explore"* and works as the *navigation hub*.
 
 | Element | Details |
 |---|---|
-| 🕒 **Header** | Project title, *Home / Executive Dashboard* and the **Data as of** date |
-| 💰 **KPI card** | Total Revenue |
-| 🛒 **KPI card** | Total Orders |
-| 📊 **Navigation card** | **Sales Overview**: revenue and orders, orders by category, brand and city tier, filters |
-| 📦 **Navigation card** | **Product Analysis**: total products, inventory by size, revenue by brand and city tier, product table, order status |
-| 🔘 **Buttons** | **Open Report →** for both pages |
-| 🧾 **Footer** | Myntra Sales &amp; Product Analysis, Power BI Project PR2, Created by Kavita Khushalani |
+| 🕒 *Header* | Project title, Home / Executive Dashboard and the *Data as of* date |
+| 💰 *KPI card* | Total Revenue |
+| 🛒 *KPI card* | Total Orders |
+| 📊 *Navigation card* | *Sales Overview*: revenue and orders, orders by category, brand and city tier, filters |
+| 📦 *Navigation card* | *Product Analysis*: total products, inventory by size, revenue by brand and city tier, product table, order status |
+| 🔘 *Buttons* | *Open Report →* for both pages |
+| 🧾 *Footer* | Myntra Sales &amp; Product Analysis, Power BI Project PR2, Created by Kavita Khushalani |
 
 > [!TIP]
 > Start here. Click a card on the home page and the report jumps straight to that page.
@@ -203,7 +203,7 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 </div>
 
-**Goal:** understand *how much* is selling and *where*.
+*Goal:* understand how much is selling and where.
 
 ### 🔹 KPI Cards
 
@@ -218,22 +218,22 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 | Chart | Type | Fields | What it tells you |
 |---|:-:|---|---|
-| **Orders trend** | 📈 Area | Order Date (Month), Total Orders | How orders move month by month |
-| **Revenue trend** | 📈 Area | Order Date Corrected (Month), Total Revenue | How revenue moves month by month |
-| **Orders by Category** | 📊 Column | Category, Total Orders | Which categories get the most orders |
-| **Orders by Brand** | 📊 Bar | Brand_Name, Total Orders | Brand comparison by orders |
-| **Orders by City Tier** | 🍩 Donut | City_Tier, Total Orders | Share of orders from each city tier |
+| *Orders trend* | 📈 Area | Order Date (Month), Total Orders | How orders move month by month |
+| *Revenue trend* | 📈 Area | Order Date Corrected (Month), Total Revenue | How revenue moves month by month |
+| *Orders by Category* | 📊 Column | Category, Total Orders | Which categories get the most orders |
+| *Orders by Brand* | 📊 Bar | Brand_Name, Total Orders | Brand comparison by orders |
+| *Orders by City Tier* | 🍩 Donut | City_Tier, Total Orders | Share of orders from each city tier |
 
 ### 🔹 Slicers (Filters)
 
 | Slicer | Field | Use |
 |---|---|---|
-| 🏷️ **Brand** | `Brand_Name` | Focus on one or more brands |
-| 👗 **Category** | `Category` | Focus on a product category |
-| 🏙️ **City Tier** | `City_Tier` | Compare Tier 1, 2 and 3 cities |
+| 🏷️ *Brand* | Brand_Name | Focus on one or more brands |
+| 👗 *Category* | Category | Focus on a product category |
+| 🏙️ *City Tier* | City_Tier | Compare Tier 1, 2 and 3 cities |
 
 > [!NOTE]
-> The **PAGE 2** button on this page takes the user to **Product Analysis**.
+> The *PAGE 2* button on this page takes the user to *Product Analysis*.
 
 <div align="center">
 
@@ -254,18 +254,18 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 </div>
 
-**Goal:** understand *what* is selling and *what is in stock*.
+*Goal:* understand what is selling and what is in stock.
 
 ### 🔹 Charts and Table
 
 | Visual | Type | Fields | What it tells you |
 |---|:-:|---|---|
-| **Total Products** | 🍩 Donut | Category, Total Products | Product share by category |
-| **Total Inventory** | 📊 Column | size, Sum of inventory | Stock available in each size |
-| **Revenue by City Tier** | 📊 Column | City_Tier, Total Revenue | Which city tier earns the most |
-| **Revenue by Brand** | 📊 Bar | Brand_Name, Total Revenue | Brand comparison by revenue |
-| **Orders by Order Status** | 🍩 Donut | Order_Status, Total Orders | Split of delivered, cancelled and other statuses |
-| **Product-wise table** | 🧾 Table | Product_Name, Brand_Name, Category, Total Orders, Total Revenue | Detailed product view |
+| *Total Products* | 🍩 Donut | Category, Total Products | Product share by category |
+| *Total Inventory* | 📊 Column | size, Sum of inventory | Stock available in each size |
+| *Revenue by City Tier* | 📊 Column | City_Tier, Total Revenue | Which city tier earns the most |
+| *Revenue by Brand* | 📊 Bar | Brand_Name, Total Revenue | Brand comparison by revenue |
+| *Orders by Order Status* | 🍩 Donut | Order_Status, Total Orders | Split of delivered, cancelled and other statuses |
+| *Product-wise table* | 🧾 Table | Product_Name, Brand_Name, Category, Total Orders, Total Revenue | Detailed product view |
 
 > [!TIP]
 > Use this page to find top-selling products and to check which sizes have the most stock.
@@ -330,12 +330,12 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 | Table | Purpose | Key columns used |
 |---|---|---|
-| 🧾 `myntra_orders_master` | Main **fact table** with every order | Brand_Name, Category, City_Tier, Order_Date, Order Date Corrected, Order_Status |
-| 🛒 `myntra_product_catalog` | Product details | Product_Name, Brand_Name, Category |
-| 📏 `size_inventory` | Inventory by size | size, inventory |
-| 🎉 `myntra_festive_orders` | Festive-season orders | Used for the Revenue Cr measure |
-| ☀️ `myntra_summer_orders` | Summer-season orders | Seasonal analysis |
-| ❄️ `myntra_winter_orders` | Winter-season orders | Seasonal analysis |
+| 🧾 myntra_orders_master | Main *fact table* with every order | Brand_Name, Category, City_Tier, Order_Date, Order Date Corrected, Order_Status |
+| 🛒 myntra_product_catalog | Product details | Product_Name, Brand_Name, Category |
+| 📏 size_inventory | Inventory by size | size, inventory |
+| 🎉 myntra_festive_orders | Festive-season orders | Used for the Revenue Cr measure |
+| ☀️ myntra_summer_orders | Summer-season orders | Seasonal analysis |
+| ❄️ myntra_winter_orders | Winter-season orders | Seasonal analysis |
 
 <details>
 <summary><b>🧮 KPIs and Measures (click to expand)</b></summary>
@@ -344,11 +344,11 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 | Measure | Where it is used | Meaning |
 |---|---|---|
-| `Total Orders` | Cards, area chart, bar, column and donut charts, table | Number of orders for the current filter selection |
-| `Total Revenue` | Area chart, bar and column charts, table | Total sales value for the current filter selection |
-| `Revenue Cr` | Revenue KPI card | Revenue shown in **crores** for easy reading |
-| `Total Products` | Product donut chart | Number of products in the catalog |
-| Sum of `inventory` | Inventory column chart | Stock available for each size |
+| Total Orders | Cards, area chart, bar, column and donut charts, table | Number of orders for the current filter selection |
+| Total Revenue | Area chart, bar and column charts, table | Total sales value for the current filter selection |
+| Revenue Cr | Revenue KPI card | Revenue shown in *crores* for easy reading |
+| Total Products | Product donut chart | Number of products in the catalog |
+| Sum of inventory | Inventory column chart | Stock available for each size |
 
 </details>
 
@@ -357,8 +357,8 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 
 <br/>
 
-- `myntra_orders_master` is the main table and feeds most visuals.
-- A corrected order-date column (**Order Date Corrected**) is used for the revenue trend.
+- myntra_orders_master is the main table and feeds most visuals.
+- A corrected order-date column (*Order Date Corrected*) is used for the revenue trend.
 - Power BI's date hierarchy (Year, Quarter, Month, Day) is used for the monthly charts.
 - Text columns such as Brand, Category and City Tier are used as slicers and chart axes.
 - Seasonal tables (festive, summer, winter) are available for season-wise analysis.
@@ -378,7 +378,7 @@ The landing page welcomes the user with **"Select a report to explore"** and wor
 <a id="design"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%A8%20%20DESIGN%20AND%20THEME&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎨  DESIGN & THEME"/>
 
-The report uses a custom **purple, magenta and orange** gradient theme inspired by Myntra's brand look, on a deep navy navigation panel with white working areas.
+The report uses a custom *purple, magenta and orange* gradient theme inspired by Myntra's brand look, on a deep navy navigation panel with white working areas.
 
 <div align="center">
 
@@ -393,18 +393,18 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
 
 | Colour | Hex | Used for |
 |---|---|---|
-| 🟣 Royal Purple | `#6A1B9A` | Gradient start, Sales Overview accents |
-| 🔮 Electric Violet | `#780AED` | Active page button, highlights |
-| 🌸 Myntra Magenta | `#D6007F` | Main brand colour, headings, buttons |
-| 🟠 Sunset Orange | `#FF6F1A` | Gradient end, Product Analysis accents |
-| 🌃 Midnight Navy | `#1A0B3B` | Navigation panel and footer |
-| 🟢 Fresh Green | `#2E7D32` | Accent stripe on the home KPI card |
+| 🟣 Royal Purple | #6A1B9A | Gradient start, Sales Overview accents |
+| 🔮 Electric Violet | #780AED | Active page button, highlights |
+| 🌸 Myntra Magenta | #D6007F | Main brand colour, headings, buttons |
+| 🟠 Sunset Orange | #FF6F1A | Gradient end, Product Analysis accents |
+| 🌃 Midnight Navy | #1A0B3B | Navigation panel and footer |
+| 🟢 Fresh Green | #2E7D32 | Accent stripe on the home KPI card |
 
-**Design decisions**
+*Design decisions*
 - 🖼️ Custom full-page backgrounds (1920 x 1080) with a gradient header and left navigation look.
 - 🧩 Custom icons (cart, rupee, label, product cube, sales chart) are used on cards and buttons.
 - 📐 Same layout on both report pages, so users never feel lost.
-- 🕒 A **Data as of** date is shown in the header for clarity.
+- 🕒 A *Data as of* date is shown in the header for clarity.
 
 <div align="center">
 
@@ -460,14 +460,14 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
 | Step | Action |
 |:-:|---|
 | 1️⃣ | Download or clone this repository |
-| 2️⃣ | Open **`Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix`** in the latest **Power BI Desktop** |
-| 3️⃣ | Start on the **HOME** page and use **Open Report →** to move between pages |
-| 4️⃣ | Use the **Brand, Category and City Tier** slicers to explore the data |
-| 5️⃣ | Open **PRODUCT ANALYSIS** to check products, inventory and order status |
+| 2️⃣ | Open *Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix* in the latest *Power BI Desktop* |
+| 3️⃣ | Start on the *HOME* page and use *Open Report →* to move between pages |
+| 4️⃣ | Use the *Brand, Category and City Tier* slicers to explore the data |
+| 5️⃣ | Open *PRODUCT ANALYSIS* to check products, inventory and order status |
 
 ### 📁 Project Structure
 
-```text
+text
 📦 Myntra-Sales-Product-Analysis-PR2
  ┣ 📜 Myntra_Sales_Product_Analysis_PR2_POWER_BI.pbix   ← Power BI report
  ┣ 📂 screenshots
@@ -475,7 +475,7 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
  ┃ ┣ 🖼️ 02_sales_overview.png
  ┃ ┗ 🖼️ 03_product_analysis.png
  ┗ 📜 README.md
-```
+
 
 <div align="center">
 
@@ -490,24 +490,24 @@ The report uses a custom **purple, magenta and orange** gradient theme inspired 
 <a id="conclusion"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:780AED,100:1A0B3B&text=%F0%9F%8E%AF%20%20CONCLUSION&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🎯  CONCLUSION"/>
 
-This project shows how plain order tables can become a clear, interactive business story in Power BI. The report makes it easy to track **orders and revenue**, compare **brands, categories and city tiers**, and understand **products, inventory and order status** in one place.
+This project shows how plain order tables can become a clear, interactive business story in Power BI. The report makes it easy to track *orders and revenue, compare **brands, categories and city tiers, and understand **products, inventory and order status* in one place.
 
-Along the way the project covered the full Power BI workflow: **data modelling, DAX measures, KPI design, chart selection, slicers, cross-filtering, navigation, theming and custom icons**.
+Along the way the project covered the full Power BI workflow: *data modelling, DAX measures, KPI design, chart selection, slicers, cross-filtering, navigation, theming and custom icons*.
 
 ### 📚 What I Learned
 
-- Designing a **multi-page report** with a clear home page and navigation
-- Creating **DAX measures** that react to slicers
-- Choosing the **right chart** for each question (trend, comparison, share)
-- Using a **consistent colour theme** for a professional look
+- Designing a *multi-page report* with a clear home page and navigation
+- Creating *DAX measures* that react to slicers
+- Choosing the *right chart* for each question (trend, comparison, share)
+- Using a *consistent colour theme* for a professional look
 
 ### 🔭 Future Improvements
 
-- [ ] Add **drill-through** from brand to product details
-- [ ] Add **month-over-month and year-over-year growth** cards
-- [ ] Add a **profit and discount analysis** page
-- [ ] Publish to **Power BI Service** with scheduled refresh
-- [ ] Create a **mobile layout** for the report
+- [ ] Add *drill-through* from brand to product details
+- [ ] Add *month-over-month and year-over-year growth* cards
+- [ ] Add a *profit and discount analysis* page
+- [ ] Publish to *Power BI Service* with scheduled refresh
+- [ ] Create a *mobile layout* for the report
 
 <div align="center">
 
@@ -526,10 +526,10 @@ Your feedback helps this project get better. 💜
 
 | | How you can help |
 |:-:|---|
-| ⭐ | Liked it? **Star the repository** |
-| 🐞 | Found a mistake? **Open an issue** |
-| 💡 | Have an idea for a new chart, page or KPI? **Share a suggestion** |
-| 🔀 | Want to improve it? **Fork the repo and send a pull request** |
+| ⭐ | Liked it? *Star the repository* |
+| 🐞 | Found a mistake? *Open an issue* |
+| 💡 | Have an idea for a new chart, page or KPI? *Share a suggestion* |
+| 🔀 | Want to improve it? *Fork the repo and send a pull request* |
 
 <div align="center">
 
