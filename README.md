@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=220&section=header&text=MYNTRA%20SALES%20DASHBOARD&fontSize=50&fontColor=ffffff&fontAlignY=40" alt="Myntra Sales Dashboard banner" width="100%"/>
+
+<br/>
+
 <img src="assets/hero_banner.svg" alt="Myntra Sales and Product Analytics - Power BI Dashboard" width="100%"/>
 
 <br/>
@@ -18,6 +22,8 @@
 ![Status](https://img.shields.io/badge/Status-Completed-2E7D32?style=for-the-badge)
 ![Author](https://img.shields.io/badge/Author-Kavita%20Khushalani-FF6F1A?style=for-the-badge)
 
+**🛍️ A 3-page, fully interactive Power BI report that explores Myntra's orders, revenue, products and inventory.**
+
 ### 🧭 Quick Navigation
 
 [🌟 Overview](#-project-overview) &nbsp;|&nbsp; [🎞️ Sample Output](#️-sample-output) &nbsp;|&nbsp; [✨ Features](#-key-features) &nbsp;|&nbsp; [📑 Pages](#-report-pages) &nbsp;|&nbsp; [🗂️ Data Model](#️-data-model) &nbsp;|&nbsp; [🧮 KPIs](#-kpis--measures) &nbsp;|&nbsp; [🎨 Theme](#-design-theme) &nbsp;|&nbsp; [⚙️ How to Open](#️-how-to-open)
@@ -25,6 +31,8 @@
 </div>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=PROJECT%20OVERVIEW&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="PROJECT OVERVIEW" width="100%"/>
 
 <img src="assets/sec_01.svg" alt="01 Project Overview" width="100%"/>
 
@@ -45,6 +53,8 @@ Instead of reading rows of data, a manager can open the report and instantly see
 | **Data as of** | 09-Dec-2026 |
 | **Author** | Kavita Khushalani |
 
+> ✨ **Highlights:** custom home page with navigation buttons • KPI cards • area, bar, column and donut charts • product table • Brand, Category and City Tier slicers • consistent branded theme
+
 ### 🎯 Project Objectives
 
 - Build a **single dashboard** that gives a quick business picture of Myntra's sales.
@@ -55,9 +65,13 @@ Instead of reading rows of data, a manager can open the report and instantly see
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=SAMPLE%20OUTPUT&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="SAMPLE OUTPUT" width="100%"/>
+
 <img src="assets/sec_02.svg" alt="02 Sample Output" width="100%"/>
 
 ## 🎞️ Sample Output
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=HOME%20PAGE&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="HOME PAGE" width="100%"/>
 
 <img src="assets/page_home.svg" alt="Home Page" width="100%"/>
 
@@ -65,17 +79,23 @@ The landing page of the report with a branded gradient header, **Total Revenue**
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=SALES%20OVERVIEW&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="SALES OVERVIEW" width="100%"/>
+
 <img src="assets/page_sales.svg" alt="Sales Overview" width="100%"/>
 
 Shows how much is selling and where: KPI cards, monthly order and revenue trends, orders by category and brand, and orders by city tier. Brand, Category and City Tier slicers filter the whole page.
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=56&section=header&text=PRODUCT%20ANALYSIS&fontSize=24&fontColor=ffffff&fontAlignY=52" alt="PRODUCT ANALYSIS" width="100%"/>
+
 <img src="assets/page_product.svg" alt="Product Analysis" width="100%"/>
 
 Shows what is selling and what is in stock: products by category, inventory by size, revenue by brand and city tier, order status split, and a product-wise table with orders and revenue.
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=KEY%20FEATURES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="KEY FEATURES" width="100%"/>
 
 <img src="assets/sec_03.svg" alt="03 Key Features" width="100%"/>
 
@@ -95,6 +115,8 @@ Shows what is selling and what is in stock: products by category, inventory by s
 | 💡 | **KPI Cards** | Big, readable cards for the most important numbers |
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=REPORT%20PAGES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="REPORT PAGES" width="100%"/>
 
 <img src="assets/sec_04.svg" alt="04 Report Pages" width="100%"/>
 
@@ -160,6 +182,8 @@ The entry point of the report. It welcomes the user with the message **"Select a
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=DATA%20MODEL&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="DATA MODEL" width="100%"/>
+
 <img src="assets/sec_05.svg" alt="05 Data Model" width="100%"/>
 
 ## 🗂️ Data Model
@@ -180,6 +204,8 @@ The entry point of the report. It welcomes the user with the message **"Select a
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=KPIs%20%26%20MEASURES&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="KPIs & MEASURES" width="100%"/>
+
 <img src="assets/sec_06.svg" alt="06 KPIs and Measures" width="100%"/>
 
 ## 🧮 KPIs & Measures
@@ -193,6 +219,8 @@ The entry point of the report. It welcomes the user with the message **"Select a
 | Sum of `inventory` | Inventory column chart | Stock available for each size |
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=DESIGN%20THEME&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="DESIGN THEME" width="100%"/>
 
 <img src="assets/sec_07.svg" alt="07 Design Theme" width="100%"/>
 
@@ -217,6 +245,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=BUSINESS%20QUESTIONS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="BUSINESS QUESTIONS" width="100%"/>
+
 <img src="assets/sec_08.svg" alt="08 Business Questions Answered" width="100%"/>
 
 ## 🔍 Business Questions Answered
@@ -231,7 +261,21 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 - 🛒 Which products bring in the most orders and revenue?
 - 🎉 How do festive, summer and winter orders compare?
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=INSIGHTS%20YOU%20CAN%20EXPLORE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="INSIGHTS YOU CAN EXPLORE" width="100%"/>
+
+### 🔍 Insights You Can Explore
+
+- 📈 Month-by-month trend of orders and revenue
+- 🏆 Top brands by orders and by revenue
+- 🗺️ Which city tier contributes the most to revenue
+- 👗 Category-wise order share
+- 📏 Which sizes hold the most inventory
+- 🚚 Share of delivered, cancelled and other order statuses
+- 🎉 Festive vs summer vs winter order behaviour
+
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=HOW%20TO%20OPEN&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="HOW TO OPEN" width="100%"/>
 
 <img src="assets/sec_09.svg" alt="09 How to Open" width="100%"/>
 
@@ -247,6 +291,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 > 💡 **Tip:** Press `Ctrl` + click on a button in Power BI Desktop to follow the navigation link.
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=PROJECT%20STRUCTURE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="PROJECT STRUCTURE" width="100%"/>
 
 <img src="assets/sec_10.svg" alt="10 Project Structure" width="100%"/>
 
@@ -265,6 +311,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=TOOLS%20%26%20SKILLS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="TOOLS & SKILLS" width="100%"/>
+
 <img src="assets/sec_11.svg" alt="11 Tools and Skills" width="100%"/>
 
 ## 🧰 Tools & Skills
@@ -279,6 +327,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=LEARNINGS&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="LEARNINGS" width="100%"/>
+
 <img src="assets/sec_12.svg" alt="12 Learnings" width="100%"/>
 
 ## 📚 Learnings
@@ -290,6 +340,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 - Working with **multiple tables** (orders, catalog, inventory, seasonal data).
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=70&section=header&text=FUTURE%20SCOPE&fontSize=30&fontColor=ffffff&fontAlignY=52" alt="FUTURE SCOPE" width="100%"/>
 
 <img src="assets/sec_13.svg" alt="13 Future Scope" width="100%"/>
 
@@ -313,6 +365,8 @@ The whole report follows one **purple → magenta → orange** gradient inspired
 ![Theme](https://img.shields.io/badge/Theme-Purple%20%7C%20Magenta%20%7C%20Orange-6A1B9A?style=for-the-badge)
 
 ⭐ *If you liked this project, give it a star!* ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,50:D6007F,100:FF6F1A&height=120&section=footer" alt="footer" width="100%"/>
 
 <img src="assets/footer_wave.svg" alt="Thank you" width="100%"/>
 
