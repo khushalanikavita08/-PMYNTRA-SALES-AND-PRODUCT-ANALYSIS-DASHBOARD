@@ -2,9 +2,6 @@
 <a id="top"></a>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:6A1B9A,50:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20AND%20PRODUCT%20ANALYSIS&fontColor=ffffff&fontSize=44&fontAlign=50&fontAlignY=42&desc=POWER%20BI%20EXECUTIVE%20DASHBOARD%20%C2%B7%20PROJECT%20PR2&descSize=20&descAlignY=72&descAlign=50" width="100%" alt="Myntra Sales and Product Analysis"/>
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:1A0B3B,45:D6007F,100:FF6F1A&text=MYNTRA%20SALES%20DASHBOARD&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20AND%20PRODUCT%20ANALYTICS%20%C2%B7%20PR2&descSize=22&descAlignY=58&animation=twinkling" width="100%" alt="Myntra Sales Dashboard banner"/>
 
