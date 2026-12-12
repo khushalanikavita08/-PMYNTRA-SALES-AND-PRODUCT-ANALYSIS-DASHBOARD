@@ -284,6 +284,12 @@ The landing page welcomes the user with *"Select a report to explore"* and works
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:FF6F1A,100:D6007F&text=%F0%9F%93%A4%20%20SAMPLE%20OUTPUT&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="📤  SAMPLE OUTPUT"/>
 
 <br/>
+<img width="264" height="174" alt="sample sales overview " src="https://github.com/user-attachments/assets/cbec85f5-2d88-44dd-bbac-67979c16c6cd" />
+ <img width="221" height="217" alt="product colum chart " src="https://github.com/user-attachments/assets/d9fa3bc3-8be1-45ab-970a-082cfa1410d9" />
+<img width="244" height="188" alt="total orders sample " src="https://github.com/user-attachments/assets/edfc6223-758b-43cf-a7c7-54af9e4926ab" />
+
+https://drive.google.com/file/d/1D0QJX7pnEPA9h1Y4JWSZbHXHUvEixfFQ/view?usp=sharing 
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:1A0B3B,100:D6007F&text=%F0%9F%8F%A0%20%20HOME%20PAGE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="🏠  HOME PAGE"/>
 
